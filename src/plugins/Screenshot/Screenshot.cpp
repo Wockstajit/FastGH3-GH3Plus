@@ -9,7 +9,7 @@
 #include <d3d9.h>
 #include <D3dx9tex.h>
 
-#pragma comment(lib, "E:\\D3D9\\d3dx9.lib")
+#pragma comment(lib, "d3dx9.lib")
 static GH3P::Patcher g_patcher = GH3P::Patcher(__FILE__);
 static LPDIRECT3DDEVICE9* d3ddev = (LPDIRECT3DDEVICE9*)0x00C5C7A8;
 //#define STBIW_WINDOWS_UTF8

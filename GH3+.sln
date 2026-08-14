@@ -37,6 +37,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GemLimitFix", "src\plugins\
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "HelgaBot", "src\plugins\helgaBot\helgaBot.vcxproj", "{D80E2278-1EE1-4DAD-9DFA-E96646DD39AC}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GH5Slider", "src\plugins\gh5Slider\GH5Slider.vcxproj", "{44F114FF-287B-4E10-B9BC-8753E907C97A}"
+EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Reverse Engineering", "Reverse Engineering", "{2627C5DA-4BE7-4219-BFAF-69F42104C943}"
 	ProjectSection(SolutionItems) = preProject
 		src\gh3\GH3Functions.h = src\gh3\GH3Functions.h
@@ -154,6 +156,12 @@ Global
 		{D80E2278-1EE1-4DAD-9DFA-E96646DD39AC}.Release|Win32.Build.0 = Release|Win32
 		{D80E2278-1EE1-4DAD-9DFA-E96646DD39AC}.Release|x64.ActiveCfg = Release|x64
 		{D80E2278-1EE1-4DAD-9DFA-E96646DD39AC}.Release|x64.Build.0 = Release|x64
+		{44F114FF-287B-4E10-B9BC-8753E907C97A}.Debug|Win32.ActiveCfg = Release|Win32
+		{44F114FF-287B-4E10-B9BC-8753E907C97A}.Debug|Win32.Build.0 = Release|Win32
+		{44F114FF-287B-4E10-B9BC-8753E907C97A}.Debug|x64.ActiveCfg = Release|Win32
+		{44F114FF-287B-4E10-B9BC-8753E907C97A}.Release|Win32.ActiveCfg = Release|Win32
+		{44F114FF-287B-4E10-B9BC-8753E907C97A}.Release|Win32.Build.0 = Release|Win32
+		{44F114FF-287B-4E10-B9BC-8753E907C97A}.Release|x64.ActiveCfg = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -174,5 +182,6 @@ Global
 		{6176FF08-5AA8-41B5-836A-7F8E647B91E0} = {E2398C90-1F1C-4DEB-9430-CC10D92C630A}
 		{FC2FD39A-C98B-49E8-92A9-0B5BD7842C12} = {E2398C90-1F1C-4DEB-9430-CC10D92C630A}
 		{D80E2278-1EE1-4DAD-9DFA-E96646DD39AC} = {E2398C90-1F1C-4DEB-9430-CC10D92C630A}
+		{44F114FF-287B-4E10-B9BC-8753E907C97A} = {E2398C90-1F1C-4DEB-9430-CC10D92C630A}
 	EndGlobalSection
 EndGlobal

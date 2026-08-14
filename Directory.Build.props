@@ -1,0 +1,10 @@
+<Project>
+  <!-- Local override: stock GH3+ targets Windows SDK 8.1 + v140_xp. -->
+  <PropertyGroup>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <PlatformToolset>v143</PlatformToolset>
+    <DXSDK_DIR Condition="'$(DXSDK_DIR)' == ''">$(MSBuildThisFileDirectory)..\..\BuildTools\DXSDK\</DXSDK_DIR>
+    <IncludePath>$(DXSDK_DIR)Include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(DXSDK_DIR)Lib\x86;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+</Project>

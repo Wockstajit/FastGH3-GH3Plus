@@ -180,10 +180,12 @@ void __stdcall LoadOpenHopoTappingBits(GH3::QbArray *noteQbArr, GH3::QbArray *pl
 		sustainLength = noteQbArr->Get(currentNote + 1);
 		fretMask = static_cast<FretMask>(noteQbArr->Get(currentNote + 2));
 
-		if (sustainLength * (fretMask & QbFretMask::QbHopoflip) != 0)
+		// Modifier bits are independent of sustain length. Multiplication made
+		// every force/tap flag disappear on zero-length gems.
+		if ((fretMask & QbFretMask::QbHopoflip) != 0)
 			hopoFlip = true;
 
-		if (sustainLength * (fretMask & QbFretMask::QbTapping) != 0)
+		if ((fretMask & QbFretMask::QbTapping) != 0)
 			tappingFlag = true;
 
 		openLength = sustainLength * ((fretMask >> 7) & 1);
